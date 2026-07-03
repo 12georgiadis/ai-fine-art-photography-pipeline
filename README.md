@@ -22,3 +22,5 @@ Open-weight models you run yourself give: no content-policy refusals on legitima
 Independent field notes. No affiliation with any vendor. Model names and dates are from public sources as of mid-2026. **Respect each model's license** for your own use (several strong open models are non-commercial), and **disclose AI use** per the rules of any exhibition or competition — AI in art-photography prizes is still a contested, evolving question.
 
 Text licensed **CC-BY-4.0**.
+
+By [Ismaël Joffroy Chandoutis](https://ismaeljoffroychandoutis.com).
