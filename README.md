@@ -1,3 +1,5 @@
+**English** · [Français](README.fr.md)
+
 # AI Fine-Art Photography Pipeline — Field Notes (mid-2026)
 
 Practitioner field notes on making **print-grade still images with AI** that read like real medium / large-format photography, using a **local-first ComfyUI pipeline** (open-weight models) plus frontier subscription models where they actually help.
